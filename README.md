@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by eryildiz, hdemirel.*
+*This project has been created as part of the 42 curriculum by eryildiz, hdemirel, ayegen, fekiz.*
 
 # ft_transcendence
 
@@ -157,10 +157,14 @@ The bundled TLS key is already public. Treat it as exposed and replace it wherev
 
 ## Team information and individual contributions
 
-The implementation was developed collaboratively by four 42 students. The following attributions were confirmed from local project records. Two collaborator credits are pending confirmation.
+The four contributors developed the application collaboratively. The repository owner confirmed the complete team.
 
-- **Eren Yıldız** (`eryildiz`) is the project owner and the author recorded on the public source import.
-- **Hüseyin Demirel** (`hdemirel`) is recorded in the original local Git history and source headers.
+### Authors
+
+- **Eren Yıldız** (`eryildiz`)
+- **Hüseyin Demirel** (`hdemirel`)
+- **Ahmet Fatih Yegen** (`ayegen`)
+- **Furkan Ekiz** (`fekiz`)
 
 ### Project management
 
